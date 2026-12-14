@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#62d9ff" stroke-opacity=".13" stroke-width=".7"/></pattern>
+ <pattern id="small" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M6 0H0V6" fill="none" stroke="#62d9ff" stroke-opacity=".045" stroke-width=".5"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a35"/><stop offset="1" stop-color="#092b50"/></linearGradient>
+ <style>.m{font-family:'Consolas','Courier New',monospace}.c{fill:#8ce8ff}.w{fill:#d7f6ff}.dim{fill:#559bbd}.line{stroke:#65dfff;stroke-opacity:.65;fill:none}.thin{stroke:#65dfff;stroke-opacity:.28;fill:none}</style>
+</defs>
+<rect width="1200" height="330" rx="8" fill="url(#bg)"/><rect width="1200" height="330" rx="8" fill="url(#grid)"/><rect width="1200" height="330" rx="8" fill="url(#small)"/>
+
+<rect x="12" y="12" width="1176" height="306" rx="5" class="line" stroke-width="1.5"/>
+<path d="M12 52H1188 M34 12V318 M1166 12V318" class="thin"/>
+<path d="M34 67H1166 M34 284H1166" class="thin"/>
+<text x="54" y="39" class="m dim" font-size="13">PROJECT / PROFILE SHEET</text><text x="1148" y="39" text-anchor="end" class="m c" font-size="13">DRAWING NO. AMZ-001</text>
+<text x="68" y="145" class="m w" font-size="64" font-weight="bold">CodeWithAMZ</text>
+<text x="72" y="184" class="m c" font-size="19">PYTHON DEVELOPER  /  SOFTWARE BUILDER</text>
+<path d="M72 207H760" class="line"/><text x="72" y="241" class="m dim" font-size="14">DESIGN  ·  DEVELOPMENT  ·  EXPERIMENTATION</text>
+<g transform="translate(900 88)" class="line"><circle cx="95" cy="72" r="67"/><circle cx="95" cy="72" r="51"/><path d="M95 0V144 M23 72H167 M44 21L146 123 M146 21L44 123"/><path d="M95 72L95 20 M95 72L139 96"/><circle cx="95" cy="72" r="5" fill="#8ce8ff"/></g>
+<text x="1147" y="303" text-anchor="end" class="m dim" font-size="11">BLUEPRINT SERIES  //  01</text>
+
+</svg>
