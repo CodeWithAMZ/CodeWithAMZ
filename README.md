@@ -1,75 +1,33 @@
-<!--
-  CodeWithAMZ — GitHub Profile README
-  Keep this page focused on real skills, active learning, and projects.
--->
+<p>
+  <a href="https://github.com/codewithamz">
+    <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=codewithamz&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F352883702%3Fu%3D249f2568b5a9260c54b0494273c6f729628d2d12%26v%3D4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-hero?username=codewithamz&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F352883702%3Fu%3D249f2568b5a9260c54b0494273c6f729628d2d12%26v%3D4&amp;mode=light" alt="codewithamz — Architectural Blueprint CAD" width="100%"></picture>
+  </a>
+</p>
 
-<div align="center">
+<p>
+  <a href="https://github.com/codewithamz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=github&amp;i=0&amp;mode=light" alt="@codewithamz" height="32"></picture></a>
+  <a href="https://github.com/CodeWithAMZ/no"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=no&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=flagship&amp;i=1&amp;r=no&amp;mode=light" alt="no" height="32"></picture></a>
+  <a href="https://github.com/codewithamz?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-link?username=codewithamz&amp;skin=blueprint-cad&amp;k=repos&amp;i=2&amp;mode=light" alt="Repositories" height="32"></picture></a>
+</p>
 
-# CodeWithAMZ
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=codewithamz&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=codewithamz&amp;skin=blueprint-cad&amp;n=1&amp;c=4&amp;mode=light" alt="Selected Repositories" width="100%"></picture>
+</p>
 
-### Python Developer · Desktop Applications
+<p>
+  <a href="https://github.com/CodeWithAMZ/no"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=0&amp;r=no&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=0&amp;r=no&amp;mode=light" alt="no" width="49%"></picture></a>&nbsp;<a href="https://github.com/CodeWithAMZ/MyPhonebook"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=1&amp;r=MyPhonebook&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=1&amp;r=MyPhonebook&amp;mode=light" alt="MyPhonebook" width="49%"></picture></a>
+</p>
 
-I build practical software, explore clean user interfaces, and turn ideas into working projects.
+<p>
+  <a href="https://github.com/CodeWithAMZ/PasswordManager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=2&amp;r=PasswordManager&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=2&amp;r=PasswordManager&amp;mode=light" alt="PasswordManager" width="49%"></picture></a>&nbsp;<a href="https://github.com/CodeWithAMZ/MyCalculator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=3&amp;r=MyCalculator&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-card?username=codewithamz&amp;skin=blueprint-cad&amp;i=3&amp;r=MyCalculator&amp;mode=light" alt="MyCalculator" width="49%"></picture></a>
+</p>
 
-<br/>
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-head?username=codewithamz&amp;skin=blueprint-cad&amp;n=2&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-head?username=codewithamz&amp;skin=blueprint-cad&amp;n=2&amp;mode=light" alt="Contribution Activity" width="100%"></picture>
+</p>
 
-<a href="https://github.com/CodeWithAMZ">
-  <img src="https://img.shields.io/badge/GitHub-CodeWithAMZ-181717?style=for-the-badge&logo=github" alt="GitHub"/>
-</a>
-<a href="https://www.python.org/">
-  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-</a>
+<p>
+  <a href="https://github.com/codewithamz"><picture><source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-activity?username=codewithamz&amp;skin=blueprint-cad&amp;mode=dark"><img src="https://www.gitskins.com/api/section/skin-activity?username=codewithamz&amp;skin=blueprint-cad&amp;mode=light" alt="codewithamz's contribution space shooter" width="100%"></picture></a>
+</p>
 
-</div>
-
----
-
-## About
-
-I'm a Python developer interested in building desktop applications and learning the tools and engineering practices behind reliable software.
-
-- **Main focus:** Python development
-- **UI development:** Flet
-- **Currently exploring:** application architecture, packaging, and practical software development
-- **Approach:** learn by building, improve through iteration, and keep code maintainable
-
-## Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="Python, Git, GitHub, and VS Code" />
-
-</div>
-
-**Frameworks & tools:** Flet · Git · GitHub · Visual Studio Code
-
-## Selected Projects
-
-### [DBG Anbar](#)
-A school inventory management system focused on centralized data management and desktop workflows.
-
-**Built with:** Python · Flet
-
-### [My Calculator v0.1](https://github.com/CodeWithAMZ/MyCalculator)
-A desktop calculator with basic arithmetic, factorial, square root, and power operations.
-
-**Built with:** Python · Flet
-
-## GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=CodeWithAMZ&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub statistics"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithAMZ&layout=compact&hide_border=true&theme=tokyonight" alt="Top languages"/>
-
-</div>
-
----
-
-<div align="center">
-
-**Build · Learn · Improve**
-
-Thanks for stopping by. Feel free to explore my repositories!
-
-</div>
+<sub>Architectural Blueprint CAD skin · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=codewithamz">GitSkins</a></sub>
