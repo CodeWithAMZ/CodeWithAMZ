@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390">
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a12"/><stop offset="1" stop-color="#0b2b1d"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#1aff8c" stop-opacity=".16"/><stop offset="1" stop-color="#1aff8c" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#38d987" stroke-opacity=".09" stroke-width="1"/></pattern>
+  <filter id="shadow"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1000" height="390" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="390" rx="18" fill="url(#grid)"/>
+<circle cx="850" cy="170" r="280" fill="url(#glow)"/>
+<rect x="18" y="18" width="964" height="354" rx="13" fill="none" stroke="#31e887" stroke-opacity=".55"/>
+<path d="M18 62H982" stroke="#31e887" stroke-opacity=".4"/>
+<circle cx="43" cy="40" r="6" fill="#ff6b6b"/><circle cx="65" cy="40" r="6" fill="#ffd166"/><circle cx="87" cy="40" r="6" fill="#06d6a0"/>
+<text x="112" y="45" fill="#8bbba2" font-family="JetBrains Mono,Consolas,monospace" font-size="15">amz@github — zsh — 100×36</text>
+<text x="58" y="123" fill="#70ffad" font-family="JetBrains Mono,Consolas,monospace" font-size="17">$ whoami</text>
+<text x="58" y="181" fill="#e1fff0" font-family="JetBrains Mono,Consolas,monospace" font-size="48" font-weight="700">AMZ_DEV</text>
+<text x="58" y="218" fill="#8cebb5" font-family="JetBrains Mono,Consolas,monospace" font-size="18">PYTHON DEVELOPER  //  BUILDER  //  LINUX USER</text>
+<text x="58" y="273" fill="#70ffad" font-family="JetBrains Mono,Consolas,monospace" font-size="17">$ cat stack.txt</text>
+<text x="58" y="307" fill="#d2ffe3" font-family="JetBrains Mono,Consolas,monospace" font-size="18">Python  ·  Flet  ·  Flask  ·  SQLite  ·  Git</text>
+<text x="58" y="348" fill="#48d987" font-family="JetBrains Mono,Consolas,monospace" font-size="14">[ SYSTEM ONLINE ]</text>
+<rect x="235" y="336" width="10" height="16" fill="#70ffad"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
