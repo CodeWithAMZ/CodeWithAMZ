@@ -1,12 +1,7 @@
 <!-- AMZ_DEV // TERMINAL SESSION -->
 
 <p align="center">
-  <a href="https://github.com/CodeWithAMZ">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/skin-hero?username=codewithamz&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F352883702%3Fu%3D249f2568b5a9260c54b0494273c6f729628d2d12%26v%3D4&amp;mode=dark">
-      <img src="https://www.gitskins.com/api/section/skin-hero?username=codewithamz&amp;skin=blueprint-cad&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F352883702%3Fu%3D249f2568b5a9260c54b0494273c6f729628d2d12%26v%3D4&amp;mode=light" alt="AMZ DEV" width="100%">
-    </picture>
-  </a>
+  <img src="https://raw.githubusercontent.com/CodeWithAMZ/CodeWithAMZ/main/assets/terminal.svg" alt="AMZ DEV green terminal interface" width="100%">
 </p>
 
 <table>
