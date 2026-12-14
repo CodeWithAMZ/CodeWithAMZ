@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#020d08"/><stop offset=".55" stop-color="#062416"/><stop offset="1" stop-color="#03140c"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#27e879" stroke-opacity=".10"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#00ff83" stop-opacity=".18"/><stop offset="1" stop-color="#00ff83" stop-opacity="0"/></radialGradient>
+ <style>.m{font-family:'JetBrains Mono','Cascadia Code','Consolas',monospace}.g{fill:#65ff9e}.w{fill:#d7ffe5}.d{fill:#78aa8e}</style>
+</defs>
+<rect width="1200" height="330" rx="18" fill="url(#bg)"/><rect width="1200" height="330" rx="18" fill="url(#grid)"/><circle cx="1000" cy="90" r="290" fill="url(#glow)"/>
+<rect x="10" y="10" width="1180" height="310" rx="13" fill="none" stroke="#36ed88" stroke-opacity=".65" stroke-width="2"/>
+<path d="M10 58H1190" stroke="#36ed88" stroke-opacity=".35"/>
+<circle cx="36" cy="34" r="6" fill="#ff6b6b"/><circle cx="58" cy="34" r="6" fill="#ffd166"/><circle cx="80" cy="34" r="6" fill="#06d6a0"/>
+<text x="105" y="40" class="m d" font-size="15">amz@github:~ — terminal — profile</text><text x="1160" y="40" text-anchor="end" class="m g" font-size="13">● ONLINE</text>
+<text x="58" y="112" class="m g" font-size="18">$ whoami</text><text x="58" y="190" class="m w" font-size="66" font-weight="700">AMZ_DEV</text>
+<text x="61" y="231" class="m g" font-size="20">PYTHON DEVELOPER  //  BUILDER  //  LINUX USER</text>
+<text x="60" y="278" class="m d" font-size="15">[ CODE ]  ──  [ BUILD ]  ──  [ DEBUG ]  ──  [ REPEAT ]</text>
+<path d="M58 296H1140" stroke="#36ed88" stroke-opacity=".32"/>
+<text x="1140" y="313" text-anchor="end" class="m d" font-size="11">SYSTEM READY :: 2026</text>
+</svg>
