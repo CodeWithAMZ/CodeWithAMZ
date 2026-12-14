@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="76" viewBox="0 0 1100 76">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#62d9ff" stroke-opacity=".13" stroke-width=".7"/></pattern>
+ <pattern id="small" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M6 0H0V6" fill="none" stroke="#62d9ff" stroke-opacity=".045" stroke-width=".5"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a35"/><stop offset="1" stop-color="#092b50"/></linearGradient>
+ <style>.m{font-family:'Consolas','Courier New',monospace}.c{fill:#8ce8ff}.w{fill:#d7f6ff}.dim{fill:#559bbd}.line{stroke:#65dfff;stroke-opacity:.65;fill:none}.thin{stroke:#65dfff;stroke-opacity:.28;fill:none}</style>
+</defs>
+<rect width="1100" height="76" rx="8" fill="url(#bg)"/><rect width="1100" height="76" rx="8" fill="url(#grid)"/><rect width="1100" height="76" rx="8" fill="url(#small)"/>
+<rect x="2" y="2" width="1096" height="72" rx="4" class="line"/><path d="M2 19H1098 M20 2V74 M1080 2V74" class="thin"/><text x="38" y="49" class="m w" font-size="25">CONTRIBUTION ACTIVITY</text><text x="1060" y="47" text-anchor="end" class="m dim" font-size="13">SECTION 02</text>
+</svg>
