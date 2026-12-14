@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#62d9ff" stroke-opacity=".13" stroke-width=".7"/></pattern>
+ <pattern id="small" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M6 0H0V6" fill="none" stroke="#62d9ff" stroke-opacity=".045" stroke-width=".5"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a35"/><stop offset="1" stop-color="#092b50"/></linearGradient>
+ <style>.m{font-family:'Consolas','Courier New',monospace}.c{fill:#8ce8ff}.w{fill:#d7f6ff}.dim{fill:#559bbd}.line{stroke:#65dfff;stroke-opacity:.65;fill:none}.thin{stroke:#65dfff;stroke-opacity:.28;fill:none}</style>
+</defs>
+<rect width="560" height="190" rx="8" fill="url(#bg)"/><rect width="560" height="190" rx="8" fill="url(#grid)"/><rect width="560" height="190" rx="8" fill="url(#small)"/>
+<rect x="3" y="3" width="554" height="184" rx="4" class="line"/><path d="M3 32H557 M22 3V187 M538 3V187" class="thin"/><text x="35" y="23" class="m dim" font-size="10">PROJECT FILE / 01</text><text x="42" y="94" class="m w" font-size="27">no</text><path d="M42 112H515" class="thin"/><text x="42" y="145" class="m c" font-size="13">FLAGSHIP REPOSITORY</text><text x="515" y="169" text-anchor="end" class="m dim" font-size="10">OPEN DRAWING  ↗</text>
+</svg>
