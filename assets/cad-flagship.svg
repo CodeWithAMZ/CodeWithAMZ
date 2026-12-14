@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="54" viewBox="0 0 260 54">
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#62d9ff" stroke-opacity=".13" stroke-width=".7"/></pattern>
+ <pattern id="small" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M6 0H0V6" fill="none" stroke="#62d9ff" stroke-opacity=".045" stroke-width=".5"/></pattern>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#061a35"/><stop offset="1" stop-color="#092b50"/></linearGradient>
+ <style>.m{font-family:'Consolas','Courier New',monospace}.c{fill:#8ce8ff}.w{fill:#d7f6ff}.dim{fill:#559bbd}.line{stroke:#65dfff;stroke-opacity:.65;fill:none}.thin{stroke:#65dfff;stroke-opacity:.28;fill:none}</style>
+</defs>
+<rect width="260" height="54" rx="8" fill="url(#bg)"/><rect width="260" height="54" rx="8" fill="url(#grid)"/><rect width="260" height="54" rx="8" fill="url(#small)"/>
+<path d="M8 1H252L259 8V46L252 53H8L1 46V8Z" class="line"/><path d="M13 8H247V46H13Z" class="thin"/><text x="130" y="33" text-anchor="middle" class="m c" font-size="15">FLAGSHIP PROJECT</text><text x="18" y="17" class="m dim" font-size="7">LINK / 02</text>
+</svg>
